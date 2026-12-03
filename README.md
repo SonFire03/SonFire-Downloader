@@ -25,8 +25,16 @@ La bibliothèque distingue deux actions : retirer une entrée de l’historique 
 
 Le téléchargement dépend du lien, du format et des conditions de la source. Une relance peut recommencer le transfert depuis le début. Télécharge uniquement des contenus que tu es autorisé à conserver.
 
-## État du projet
+## Compiler et tester
 
-Le code local est en **0.32.1**. Ce dépôt contient pour l’instant la présentation du projet : **ni le code ni l’APK ne sont disponibles ici**. Aucun lien de téléchargement n’est proposé.
+La branche principale contient le code de **SonFire Downloader 0.32.1**. Le projet se construit avec **JDK 17** et le **SDK Android 35**. Configure le SDK dans Android Studio ou via `ANDROID_HOME`.
+
+```sh
+./gradlew testDebugUnitTest assembleDebug
+```
+
+La commande compile une APK de débogage en local. Aucune APK n’est distribuée dans ce dépôt.
+
+[Licence MIT du code SonFire](LICENSE) · [Licences et notices des composants tiers](THIRD_PARTY_NOTICES.md)
 
 [Voir la collection SonFire](https://github.com/SonFire03/SonFire-Library)

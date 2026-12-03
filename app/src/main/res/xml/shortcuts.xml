@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="paste_link" android:enabled="true" android:icon="@drawable/ic_paste"
+        android:shortcutShortLabel="@string/shortcut_paste_short" android:shortcutLongLabel="@string/shortcut_paste_long">
+        <intent android:action="fr.sonfire.downloader.PASTE_LINK" android:targetPackage="fr.sonfire.downloader" android:targetClass="fr.sonfire.downloader.MainActivity" />
+    </shortcut>
+</shortcuts>
