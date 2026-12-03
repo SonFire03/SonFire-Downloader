@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title">
+<title id="title">SonFire Downloader — VERSION 0.32.1</title>
+<defs><linearGradient id="card"><stop stop-color="#111725"/><stop offset="1" stop-color="#3B252A"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFC181" stroke-opacity=".12"/></pattern><clipPath id="frame"><rect width="880" height="200" rx="22"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="880" height="200" fill="url(#card)"/><rect x="590" width="290" height="200" fill="url(#grid)"/><rect x="0" width="7" height="200" fill="#FFC181"/>
+<g fill="none" color="#FFC181" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M732 52v66m-22-21 22 22 22-22m-74 25v29a10 10 0 0 0 10 10h84a10 10 0 0 0 10-10v-29"/><circle cx="809" cy="68" r="4" fill="currentColor"/></g>
+<rect x="36" y="32" width="168" height="30" rx="15" fill="#3B252A" stroke="#FFC181" stroke-opacity=".6"/>
+<text x="52" y="52" fill="#FFC181" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">VERSION 0.32.1</text>
+<text x="34" y="120" fill="#F3F7FC" font-family="system-ui,sans-serif" font-size="49" font-weight="750">SonFire Downloader</text>
+<text x="38" y="159" fill="#FFC181" font-family="system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="2">ANDROID</text></g>
+<rect x="1" y="1" width="878" height="198" rx="21" fill="none" stroke="#FFC181" stroke-opacity=".23"/>
+</svg>
