@@ -33,7 +33,7 @@ La branche principale contient le code de **SonFire Downloader 0.32.1**. Le proj
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
-La commande compile une APK de débogage en local. Aucune APK n’est distribuée dans ce dépôt.
+La commande compile une APK de débogage en local. Une [APK de test 0.32.1](https://github.com/SonFire03/SonFire-Downloader/releases/tag/v0.32.1-debug) est disponible dans la préversion privée.
 
 [Licence MIT du code SonFire](LICENSE) · [Licences et notices des composants tiers](THIRD_PARTY_NOTICES.md)
 
